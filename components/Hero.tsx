@@ -2,65 +2,50 @@
 
 function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden pt-0">
-      {/* Animated gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-900/10 via-blue-900/10 to-slate-900/10 animate-gradient" />
+    <section className="min-h-[88vh] flex items-center justify-center relative overflow-hidden pt-8 pb-16">
+      {/* Soft ambient glow — static, not animated */}
+      <div className="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-cyan-500/5 blur-3xl" />
 
-      {/* Floating geometric shapes */}
-      <div className="absolute top-20 left-20 w-32 h-32 bg-gradient-to-r from-slate-800/10 to-slate-700/10 rounded-full animate-float blur-xl" />
-      <div
-        className="absolute bottom-20 right-20 w-48 h-48 bg-gradient-to-r from-slate-800/10 to-slate-700/10 rounded-full animate-float blur-xl"
-        style={{ animationDelay: "2s" }}
-      />
-      <div
-        className="absolute top-1/2 left-1/3 w-24 h-24 bg-gradient-to-r from-slate-800/10 to-slate-700/10 rounded-full animate-float blur-xl"
-        style={{ animationDelay: "4s" }}
-      />
-
-      <div className="relative z-10 text-center px-8 max-w-6xl mx-auto">
-        {/* Profile Picture */}
-        <div className="animate-slide-left mb-8">
+      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+        <div className="mb-8">
           <div className="relative inline-block">
-            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white/20 glass hover-scale transition-all duration-300">
+            <div className="w-28 h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden border border-white/10 ring-1 ring-white/5 shadow-2xl shadow-black/40">
               <img
                 src="/me.jpg"
                 alt="Daniel Tadesse"
                 className="w-full h-full object-cover"
               />
             </div>
-            {/* Subtle glow effect behind image */}
-            <div className="absolute -inset-2 rounded-full bg-gradient-to-r from-slate-600/25 to-slate-500/25 blur-2xl" />
           </div>
         </div>
 
-        <div className="animate-slide-left">
-          <h1 className="text-6xl md:text-8xl font-bold mb-6">
-            <span className="bg-gradient-to-r from-slate-300 via-slate-400 to-slate-300 bg-clip-text text-transparent animate-gradient">
-              Daniel Tadesse
-            </span>
-          </h1>
-        </div>
+        <p className="text-sm md:text-base text-cyan-400/90 font-medium tracking-wide mb-4">
+          Full-stack engineer · Building in public
+        </p>
 
-        <div className="animate-slide-right" style={{ animationDelay: "0.3s" }}>
-          <h2 className="text-2xl md:text-4xl font-semibold text-gray-300 mb-8">
-            <span className="inline-block">
-              Solo Founder & Self-Taught Developer, Building in Public
-            </span>
-          </h2>
-        </div>
+        <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-white mb-5">
+          Daniel Tadesse
+        </h1>
 
-        <div className="animate-slide-left" style={{ animationDelay: "0.6s" }}>
-          <p className="text-lg md:text-xl text-gray-100 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Building a SaaS product from the ground up: architecture,
-            backend, and frontend, all of it. Learning by shipping.
-          </p>
-        </div>
+        <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-10">
+          I design and ship end-to-end products — from multi-tenant SaaS to
+          agent memory infrastructure. Architecture, backend, frontend, and
+          the hard product decisions in between.
+        </p>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-pulse">
-          <div className="w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-gray-600 rounded-full mt-2 animate-bounce" />
-          </div>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+          <a
+            href="#projects"
+            className="w-full sm:w-auto px-8 py-3 rounded-xl bg-white text-gray-950 font-semibold text-sm tracking-wide hover:bg-gray-100 transition-colors duration-200"
+          >
+            View projects
+          </a>
+          <a
+            href="#contact"
+            className="w-full sm:w-auto px-8 py-3 rounded-xl border border-white/15 text-gray-200 font-medium text-sm tracking-wide hover:border-white/30 hover:bg-white/5 transition-colors duration-200"
+          >
+            Get in touch
+          </a>
         </div>
       </div>
     </section>
