@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Particles from "@/components/Particles";
 import ModernNav from "@/components/ModernNav";
 import ModernFooter from "@/components/ModernFooter";
 
 export const metadata: Metadata = {
-  title: "Daniel Tadesse - Solo Founder & Developer",
-  description: "Solo founder and self-taught developer building a SaaS product from the ground up.",
+  title: "Daniel Tadesse — Full-stack engineer",
+  description:
+    "Full-stack engineer building multi-tenant SaaS, agent memory infrastructure, and end-to-end products. Architecture, backend, frontend, and product.",
 };
 
 export default function RootLayout({
@@ -16,10 +16,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-gradient-to-br from-gray-950 via-slate-900/30 to-gray-950">
-        <Particles />
+      <body className="min-h-screen bg-[#0a0a0f] text-white antialiased">
         <ModernNav />
-        <main className="pt-20">{children}</main>
+        <main className="pt-16">{children}</main>
         <ModernFooter />
       </body>
     </html>
