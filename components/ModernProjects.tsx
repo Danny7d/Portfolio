@@ -17,6 +17,22 @@ function ModernProjects() {
       icon: "🍽️",
     },
     {
+      name: "ContextVault",
+      description:
+        "Long-term memory infrastructure for AI agents and applications. Multi-tenant control plane for apps, namespaces, and agents; machine data plane with hybrid vector + full-text search, subject isolation, idempotent writes, and secure API keys. Built so agents remember across sessions without leaking context across tenants.",
+      highlights: [
+        "Hybrid retrieval (pgvector HNSW + PostgreSQL FTS + Reciprocal Rank Fusion)",
+        "Explicit per-namespace agent permissions (default-deny)",
+        "Peppered HMAC API keys, session + CSRF control plane, rate limiting",
+        "Pluggable embeddings (OpenAI / Gemini) with model-version isolation",
+      ],
+      stack: ["FastAPI", "Next.js", "PostgreSQL", "pgvector", "TypeScript", "Python"],
+      liveUrl: "https://contextvault-rho.vercel.app",
+      githubUrl: "https://github.com/Danny7d/ContextVault",
+      gradient: "from-violet-500 to-fuchsia-500",
+      icon: "🧠",
+    },
+    {
       name: "MailDesk",
       description:
         "No-code email platform on top of Resend. Connect your own API key once, then send and receive branded email from a Gmail-style inbox. Built with strong security focus: AES-256-GCM encrypted keys at rest, multi-tenant isolation, webhook-verified inbound mail, and rate limiting.",
@@ -33,36 +49,20 @@ function ModernProjects() {
       icon: "📧",
     },
     {
-      name: "Movie Mint",
+      name: "Spotter",
       description:
-        "Cinematic movie discovery app that surfaces trending and popular titles, supports real-time search, and shows rich detail pages with cast, ratings, and trailers. Built as a focused frontend project emphasizing clean component design, API handling, and responsive UX.",
+        "Weather-aware truck routing. Generates up to three alternative routes, samples forecasts at checkpoints, classifies travel risk (wind, rain, snow + load rules), ranks routes, and recommends the safest option — with a forecast slider and risk overlay on an interactive map.",
       highlights: [
-        "TMDB + OMDb API integration with graceful empty states",
-        "Dynamic backdrop backgrounds and hover interactions",
-        "Trailer modal with keyboard support",
-        "Fully responsive cinematic UI",
+        "Mapbox Directions alternatives + checkpoint weather sampling",
+        "Risk engine with load-aware thresholds and lexicographic ranking",
+        "0–48h corridor forecast overlay with interactive slider",
+        "110 backend tests covering risk, ranking, and API contracts",
       ],
-      stack: ["React", "Vite", "Tailwind CSS", "Axios", "TMDB API"],
-      liveUrl: "https://movie-mint-d.vercel.app/",
-      githubUrl: "https://github.com/Danny7d/Movie-Mint",
-      gradient: "from-slate-600 to-slate-700",
-      icon: "🎬",
-    },
-    {
-      name: "Pick Fashion",
-      description:
-        "Ethiopian fashion e-commerce experience with product browsing, cart flow, and Telegram bot integration for ordering and seller communication. Customers can place requests directly through Telegram; the admin side handles order management and customer messaging.",
-      highlights: [
-        "Product catalog + responsive shopping experience",
-        "Telegram bot for order requests and seller chat",
-        "Supabase-backed data and authentication",
-        "End-to-end flow from browse → order → confirmation",
-      ],
-      stack: ["React", "Supabase", "PostgreSQL", "Tailwind", "Telegram Bot"],
-      liveUrl: "https://pick-fashion.vercel.app/",
-      githubUrl: "https://github.com/Danny7d/Pick-Fashion",
-      gradient: "from-cyan-500 to-blue-500",
-      icon: "👗",
+      stack: ["React", "TypeScript", "Django", "DRF", "Mapbox", "Open-Meteo"],
+      liveUrl: "https://spotter-weather-routing-frontend.vercel.app/",
+      githubUrl: "https://github.com/Danny7d/Spotter-Weather-Routing",
+      gradient: "from-sky-500 to-blue-600",
+      icon: "🚛",
     },
   ];
 
