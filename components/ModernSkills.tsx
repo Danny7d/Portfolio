@@ -4,7 +4,6 @@ function ModernSkills() {
   const skillGroups = [
     {
       title: "Frontend",
-      icon: "⚛️",
       items: [
         "React & Next.js",
         "TypeScript",
@@ -15,7 +14,6 @@ function ModernSkills() {
     },
     {
       title: "Backend & APIs",
-      icon: "⚙️",
       items: [
         "FastAPI & Django / DRF",
         "Python & TypeScript backends",
@@ -26,7 +24,6 @@ function ModernSkills() {
     },
     {
       title: "Data & Infra",
-      icon: "🗄️",
       items: [
         "PostgreSQL & pgvector",
         "Supabase & Prisma",
@@ -37,7 +34,6 @@ function ModernSkills() {
     },
     {
       title: "Tools & Delivery",
-      icon: "🛠️",
       items: [
         "Git & GitHub",
         "Vercel & Render",
@@ -52,47 +48,40 @@ function ModernSkills() {
     "Argon2 / secure hashing",
     "NextAuth",
     "Zod",
-    "pytest / testing",
+    "pytest",
     "Telegram Bots",
     "SEO basics",
     "Linux",
-    "npm",
   ];
 
   return (
-    <section className="py-12 px-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-gradient">
-              Technical Skills
-            </span>
+    <section className="py-20 px-6">
+      <div className="max-w-6xl mx-auto">
+        <div className="mb-12">
+          <p className="text-sm text-cyan-400/90 font-medium tracking-wide mb-2">
+            Skills
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
+            Technical skills
           </h2>
-          <p className="text-xl text-gray-200 max-w-2xl mx-auto">
-            Technologies I use to design, build, and ship real products.
+          <p className="text-gray-400 max-w-xl">
+            What I use to design, build, and ship real products.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {skillGroups.map((group) => (
             <div
               key={group.title}
-              className="glass glass-hover rounded-2xl p-8 hover-glow transition-all duration-500"
+              className="rounded-2xl border border-white/8 bg-white/[0.03] p-6"
             >
-              <div className="flex items-center justify-between mb-6">
-                <h3 className="text-xl font-bold text-white">{group.title}</h3>
-                <div className="w-12 h-12 bg-gradient-to-r from-cyan-400 to-purple-400 rounded-lg flex items-center justify-center text-xl">
-                  {group.icon}
-                </div>
-              </div>
-              <ul className="space-y-3">
+              <h3 className="text-sm font-semibold text-white mb-4 tracking-wide">
+                {group.title}
+              </h3>
+              <ul className="space-y-2.5">
                 {group.items.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-3 text-gray-200 text-sm"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
-                    <span>{item}</span>
+                  <li key={item} className="text-sm text-gray-400 leading-snug">
+                    {item}
                   </li>
                 ))}
               </ul>
@@ -100,21 +89,19 @@ function ModernSkills() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="glass glass-hover rounded-2xl p-8 inline-block max-w-3xl">
-            <h3 className="text-xl font-bold text-white mb-6">
-              Also comfortable with
-            </h3>
-            <div className="flex flex-wrap gap-3 justify-center">
-              {extra.map((tech) => (
-                <span
-                  key={tech}
-                  className="px-4 py-2 glass glass-hover text-gray-300 rounded-lg text-sm hover:text-cyan-400 transition-all duration-300 hover-scale"
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
+        <div className="mt-8 rounded-2xl border border-white/8 bg-white/[0.02] p-6">
+          <h3 className="text-sm font-semibold text-gray-300 mb-4">
+            Also comfortable with
+          </h3>
+          <div className="flex flex-wrap gap-2">
+            {extra.map((tech) => (
+              <span
+                key={tech}
+                className="px-3 py-1.5 text-xs text-gray-400 rounded-lg bg-white/5 border border-white/5"
+              >
+                {tech}
+              </span>
+            ))}
           </div>
         </div>
       </div>
