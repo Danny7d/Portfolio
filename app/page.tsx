@@ -7,19 +7,19 @@ import ModernContact from "@/components/ModernContact";
 export default function Home() {
   return (
     <>
-      <div id="home" style={{ scrollMarginTop: "80px" }}>
+      <div id="home" style={{ scrollMarginTop: "72px" }}>
         <Hero />
       </div>
-      <div id="about" style={{ scrollMarginTop: "80px" }}>
-        <AboutMe />
-      </div>
-      <div id="projects" style={{ scrollMarginTop: "80px" }}>
+      <div id="projects" style={{ scrollMarginTop: "72px" }}>
         <ModernProjects />
       </div>
-      <div id="skills" style={{ scrollMarginTop: "80px" }}>
+      <div id="skills" style={{ scrollMarginTop: "72px" }}>
         <ModernSkills />
       </div>
-      <div id="contact" style={{ scrollMarginTop: "80px" }}>
+      <div id="about" style={{ scrollMarginTop: "72px" }}>
+        <AboutMe />
+      </div>
+      <div id="contact" style={{ scrollMarginTop: "72px" }}>
         <ModernContact />
       </div>
     </>
