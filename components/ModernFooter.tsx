@@ -35,19 +35,19 @@ function ModernFooter() {
       icon: "🍽️",
     },
     {
+      name: "ContextVault",
+      url: "https://github.com/Danny7d/ContextVault",
+      icon: "🧠",
+    },
+    {
       name: "MailDesk",
       url: "https://github.com/Danny7d/MailDesk",
       icon: "📧",
     },
     {
-      name: "Movie Mint",
-      url: "https://github.com/Danny7d/Movie-Mint",
-      icon: "🎬",
-    },
-    {
-      name: "Pick Fashion",
-      url: "https://github.com/Danny7d/Pick-Fashion",
-      icon: "👗",
+      name: "Spotter",
+      url: "https://github.com/Danny7d/Spotter-Weather-Routing",
+      icon: "🚛",
     },
   ];
 
@@ -87,7 +87,7 @@ function ModernFooter() {
 
               <p className="text-gray-100 leading-relaxed">
                 Building a SaaS product from the ground up, one commit at a
-                time. Let&apos;s connect.
+                time. Let's connect.
               </p>
             </div>
 
