@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import ModernNav from "@/components/ModernNav";
 import ModernFooter from "@/components/ModernFooter";
+import PourScroll from "@/components/PourScroll";
 
 export const metadata: Metadata = {
   title: "Daniel Tadesse — Full-stack engineer",
@@ -16,7 +17,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#0a0a0f] text-white antialiased">
+      <body className="min-h-screen text-ink antialiased">
+        <PourScroll />
         <ModernNav />
         <main className="pt-16">{children}</main>
         <ModernFooter />

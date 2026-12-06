@@ -7,7 +7,13 @@ const config: Config = {
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        cream: "#FFF1D0", // sunny base, bright but not white
+        ink: "#12302F", // deep teal-black for text
+        coral: "#FF6B4A",
+      },
+    },
   },
   plugins: [],
 };

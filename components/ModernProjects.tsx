@@ -14,8 +14,8 @@ function ModernProjects() {
       stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Gemini AI"],
       liveUrl: "https://tably.site",
       githubUrl: "https://github.com/Danny7d/Tably",
-      accent: "bg-orange-500",
-      button: "bg-orange-500 hover:bg-orange-400",
+      accent: "bg-orange-600",
+      button: "bg-orange-600 hover:bg-orange-700",
     },
     {
       name: "ContextVault",
@@ -31,8 +31,8 @@ function ModernProjects() {
       stack: ["FastAPI", "Next.js", "PostgreSQL", "pgvector", "Python"],
       liveUrl: "https://contextvault-rho.vercel.app",
       githubUrl: "https://github.com/Danny7d/ContextVault",
-      accent: "bg-violet-500",
-      button: "bg-violet-500 hover:bg-violet-400",
+      accent: "bg-violet-600",
+      button: "bg-violet-600 hover:bg-violet-700",
     },
     {
       name: "MailDesk",
@@ -48,8 +48,8 @@ function ModernProjects() {
       stack: ["Next.js", "TypeScript", "Prisma", "Supabase", "Resend"],
       liveUrl: "https://inbound.tably.site",
       githubUrl: "https://github.com/Danny7d/MailDesk",
-      accent: "bg-indigo-500",
-      button: "bg-indigo-500 hover:bg-indigo-400",
+      accent: "bg-indigo-600",
+      button: "bg-indigo-600 hover:bg-indigo-700",
     },
     {
       name: "Spotter",
@@ -65,8 +65,8 @@ function ModernProjects() {
       stack: ["React", "TypeScript", "Django", "DRF", "Mapbox"],
       liveUrl: "https://spotter-weather-routing-frontend.vercel.app/",
       githubUrl: "https://github.com/Danny7d/Spotter-Weather-Routing",
-      accent: "bg-sky-500",
-      button: "bg-sky-500 hover:bg-sky-400",
+      accent: "bg-sky-600",
+      button: "bg-sky-600 hover:bg-sky-700",
     },
   ];
 
@@ -74,13 +74,13 @@ function ModernProjects() {
     <section className="py-20 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
-          <p className="text-sm text-cyan-400/90 font-medium tracking-wide mb-2">
+          <p className="text-sm text-teal-700 font-medium tracking-wide mb-2">
             Work
           </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink tracking-tight mb-3">
             Featured projects
           </h2>
-          <p className="text-gray-400 max-w-xl">
+          <p className="text-ink/75 max-w-xl">
             Products and systems I designed, built, and shipped end to end.
           </p>
         </div>
@@ -89,7 +89,7 @@ function ModernProjects() {
           {projects.map((project) => (
             <article
               key={project.name}
-              className="group flex flex-col rounded-2xl border border-white/8 bg-white/[0.03] p-6 md:p-7 hover:border-white/15 hover:bg-white/[0.045] transition-colors duration-200"
+              className="group flex flex-col rounded-2xl border border-ink/10 bg-white/60 p-6 md:p-7 hover:border-ink/30 hover:bg-white/85 transition-colors duration-200"
             >
               <div className="flex items-start justify-between gap-4 mb-4">
                 <div className="flex items-center gap-3">
@@ -97,18 +97,18 @@ function ModernProjects() {
                     className={`w-2.5 h-2.5 rounded-full ${project.accent} shrink-0`}
                   />
                   <div>
-                    <h3 className="text-xl font-semibold text-white">
+                    <h3 className="text-xl font-semibold text-ink">
                       {project.name}
                     </h3>
-                    <p className="text-sm text-gray-500">{project.tagline}</p>
+                    <p className="text-sm text-ink/65">{project.tagline}</p>
                   </div>
                 </div>
-                <span className="text-xs font-medium text-emerald-400/90 bg-emerald-400/10 border border-emerald-400/20 px-2 py-0.5 rounded-full shrink-0">
+                <span className="text-xs font-medium text-emerald-700 bg-emerald-500/15 border border-emerald-600/30 px-2 py-0.5 rounded-full shrink-0">
                   Live
                 </span>
               </div>
 
-              <p className="text-[15px] text-gray-300 leading-relaxed mb-5">
+              <p className="text-[15px] text-ink/85 leading-relaxed mb-5">
                 {project.description}
               </p>
 
@@ -116,9 +116,9 @@ function ModernProjects() {
                 {project.highlights.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2 text-sm text-gray-400"
+                    className="flex items-start gap-2 text-sm text-ink/75"
                   >
-                    <span className="text-gray-600 mt-0.5 shrink-0">•</span>
+                    <span className="text-ink/65 mt-0.5 shrink-0">•</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -128,7 +128,7 @@ function ModernProjects() {
                 {project.stack.map((tech) => (
                   <span
                     key={tech}
-                    className="px-2.5 py-1 text-xs text-gray-400 rounded-md bg-white/5 border border-white/5"
+                    className="px-2.5 py-1 text-xs text-ink/75 rounded-md bg-ink/5 border border-ink/10"
                   >
                     {tech}
                   </span>
@@ -148,7 +148,7 @@ function ModernProjects() {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 text-center py-2.5 text-sm font-medium text-gray-300 rounded-lg border border-white/10 hover:border-white/20 hover:bg-white/5 transition-colors duration-150"
+                  className="flex-1 text-center py-2.5 text-sm font-medium text-ink/85 rounded-lg border border-ink/15 hover:border-ink/30 hover:bg-ink/5 transition-colors duration-150"
                 >
                   Source
                 </a>

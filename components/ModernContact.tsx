@@ -30,13 +30,13 @@ function ModernContact() {
     <section className="py-20 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
-          <p className="text-sm text-cyan-400/90 font-medium tracking-wide mb-2">
+          <p className="text-sm text-teal-700 font-medium tracking-wide mb-2">
             Contact
           </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink tracking-tight mb-3">
             Get in touch
           </h2>
-          <p className="text-gray-400 max-w-xl">
+          <p className="text-ink/75 max-w-xl">
             Open to full-stack roles, freelance work, and collaborations. Reach
             out through any channel below.
           </p>
@@ -53,31 +53,31 @@ function ModernContact() {
                   ? "noopener noreferrer"
                   : undefined
               }
-              className="rounded-2xl border border-white/8 bg-white/[0.03] p-5 hover:border-white/15 hover:bg-white/[0.05] transition-colors duration-150"
+              className="rounded-2xl border border-ink/10 bg-white/60 p-5 hover:border-ink/30 hover:bg-white/85 transition-colors duration-150"
             >
-              <p className="text-sm font-medium text-white mb-1">
+              <p className="text-sm font-medium text-ink mb-1">
                 {method.name}
               </p>
-              <p className="text-sm text-gray-300 mb-2 break-all">
+              <p className="text-sm text-ink/85 mb-2 break-all">
                 {method.value}
               </p>
-              <p className="text-xs text-gray-500">{method.description}</p>
+              <p className="text-xs text-ink/65">{method.description}</p>
             </a>
           ))}
         </div>
 
-        <div className="rounded-2xl border border-white/8 bg-white/[0.03] p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div className="rounded-2xl border border-ink/10 bg-white/60 p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
-            <p className="text-white font-medium mb-1">
+            <p className="text-ink font-medium mb-1">
               Available for full-stack work
             </p>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-ink/75">
               Freelance projects and end-to-end product builds.
             </p>
           </div>
           <a
             href="mailto:danny0988lewis@gmail.com"
-            className="inline-flex justify-center px-6 py-2.5 rounded-lg bg-white text-gray-950 text-sm font-semibold hover:bg-gray-100 transition-colors"
+            className="inline-flex justify-center px-6 py-2.5 rounded-lg bg-ink text-cream text-sm font-semibold hover:bg-ink/85 transition-colors"
           >
             Email me
           </a>

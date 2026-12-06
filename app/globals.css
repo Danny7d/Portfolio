@@ -11,9 +11,9 @@
   line-height: 1.6;
   font-weight: 400;
 
-  color-scheme: dark;
-  color: rgba(255, 255, 255, 1);
-  background: linear-gradient(135deg, #0a0a0f 0%, #0f0f1a 50%, #0a0a15 100%);
+  color-scheme: light;
+  color: #12302f;
+  background: #fff1d0;
   min-height: 100vh;
 
   font-synthesis: none;
@@ -24,21 +24,8 @@
   --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
   --secondary-gradient: linear-gradient(135deg, #374151 0%, #4b5563 100%);
   --accent-gradient: linear-gradient(135deg, #1e293b 0%, #334155 100%);
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --glass-border: rgba(255, 255, 255, 0.08);
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(18, 48, 47, 0.1);
 }
 
 /* Animations */
@@ -341,27 +328,27 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(18, 48, 47, 0.08);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #0e8f8a 0%, #0891b2 100%);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  background: linear-gradient(135deg, #0891b2 0%, #0e8f8a 100%);
 }
 
 /* Selection styling */
 ::selection {
-  background: rgba(102, 126, 234, 0.3);
-  color: white;
+  background: rgba(255, 107, 74, 0.35);
+  color: #12302f;
 }
 
 /* Focus styles */
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid #667eea;
+  outline: 2px solid #0e8f8a;
   outline-offset: 2px;
 }

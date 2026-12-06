@@ -58,13 +58,13 @@ function ModernSkills() {
     <section className="py-20 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
-          <p className="text-sm text-cyan-400/90 font-medium tracking-wide mb-2">
+          <p className="text-sm text-teal-700 font-medium tracking-wide mb-2">
             Skills
           </p>
-          <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink tracking-tight mb-3">
             Technical skills
           </h2>
-          <p className="text-gray-400 max-w-xl">
+          <p className="text-ink/75 max-w-xl">
             What I use to design, build, and ship real products.
           </p>
         </div>
@@ -73,14 +73,14 @@ function ModernSkills() {
           {skillGroups.map((group) => (
             <div
               key={group.title}
-              className="rounded-2xl border border-white/8 bg-white/[0.03] p-6"
+              className="rounded-2xl border border-ink/10 bg-white/60 p-6"
             >
-              <h3 className="text-sm font-semibold text-white mb-4 tracking-wide">
+              <h3 className="text-sm font-semibold text-ink mb-4 tracking-wide">
                 {group.title}
               </h3>
               <ul className="space-y-2.5">
                 {group.items.map((item) => (
-                  <li key={item} className="text-sm text-gray-400 leading-snug">
+                  <li key={item} className="text-sm text-ink/75 leading-snug">
                     {item}
                   </li>
                 ))}
@@ -89,15 +89,15 @@ function ModernSkills() {
           ))}
         </div>
 
-        <div className="mt-8 rounded-2xl border border-white/8 bg-white/[0.02] p-6">
-          <h3 className="text-sm font-semibold text-gray-300 mb-4">
+        <div className="mt-8 rounded-2xl border border-ink/10 bg-white/45 p-6">
+          <h3 className="text-sm font-semibold text-ink/85 mb-4">
             Also comfortable with
           </h3>
           <div className="flex flex-wrap gap-2">
             {extra.map((tech) => (
               <span
                 key={tech}
-                className="px-3 py-1.5 text-xs text-gray-400 rounded-lg bg-white/5 border border-white/5"
+                className="px-3 py-1.5 text-xs text-ink/75 rounded-lg bg-ink/5 border border-ink/10"
               >
                 {tech}
               </span>
