@@ -1,96 +1,97 @@
 "use client";
 
-import Link from 'next/link';
-import { useState } from 'react';
+import Link from "next/link";
+import { useState } from "react";
 
 function ModernNav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { path: '#home', label: 'Home', icon: '🏠' },
-    { path: '#projects', label: 'Projects', icon: '💼' },
-    { path: '#skills', label: 'Skills', icon: '⚡' },
-    { path: '#about', label: 'About', icon: '👤' },
+    { path: "#home", label: "Home" },
+    { path: "#projects", label: "Projects" },
+    { path: "#skills", label: "Skills" },
+    { path: "#about", label: "About" },
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 glass">
-      <div className="max-w-7xl mx-auto px-8 py-4">
+    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#0a0a0f]/80 backdrop-blur-md">
+      <div className="max-w-6xl mx-auto px-6 py-3.5">
         <div className="flex items-center justify-between">
-          {/* Logo */}
-          <Link 
-            href="#home" 
-            className="flex items-center space-x-2 group"
-          >
-            <div className="w-10 h-10 bg-gradient-to-r from-cyan-400 to-purple-400 rounded-lg flex items-center justify-center group-hover:animate-rotate-3d transition-all duration-300">
-              <span className="text-white font-bold text-xl">DT</span>
+          <Link href="#home" className="flex items-center gap-2.5 group">
+            <div className="w-8 h-8 rounded-lg bg-white text-gray-950 flex items-center justify-center font-bold text-sm">
+              DT
             </div>
-            <span className="text-white font-semibold text-lg hidden sm:block hover-neon transition-all duration-300">
+            <span className="text-white font-medium text-[15px] hidden sm:block">
               Daniel Tadesse
             </span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (
               <Link
                 key={item.path}
                 href={item.path}
-                className="relative group px-4 py-2 rounded-full transition-all duration-300 text-gray-300 hover:text-white"
+                className="px-3.5 py-2 rounded-lg text-sm text-gray-400 hover:text-white hover:bg-white/5 transition-colors duration-150"
               >
-                <span className="flex items-center space-x-2">
-                  <span className="text-lg">{item.icon}</span>
-                  <span>{item.label}</span>
-                </span>
-                
-                {/* Hover effect */}
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400/20 to-purple-400/20 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
+                {item.label}
               </Link>
             ))}
           </div>
 
-          {/* Contact Button */}
           <Link
             href="#contact"
-            className="hidden md:block glass glass-hover px-6 py-2 text-cyan-400 border border-cyan-400/30 rounded-full hover:border-cyan-400 hover:text-white hover-glow transition-all duration-300"
+            className="hidden md:inline-flex px-4 py-2 text-sm font-medium text-white bg-white/10 hover:bg-white/15 border border-white/10 rounded-lg transition-colors duration-150"
           >
-            Contact Me
+            Contact
           </Link>
 
-          {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden text-white p-2 glass glass-hover rounded-lg"
+            className="md:hidden text-white p-2 rounded-lg hover:bg-white/5"
+            aria-label="Toggle menu"
           >
-            <div className="w-6 h-5 flex flex-col justify-center space-y-1">
-              <div className={`w-full h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? 'rotate-45 translate-y-1.5' : ''}`} />
-              <div className={`w-full h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? 'opacity-0' : ''}`} />
-              <div className={`w-full h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? '-rotate-45 -translate-y-1.5' : ''}`} />
+            <div className="w-5 h-4 flex flex-col justify-between">
+              <div
+                className={`w-full h-0.5 bg-white transition-all duration-200 ${
+                  isMenuOpen ? "rotate-45 translate-y-[7px]" : ""
+                }`}
+              />
+              <div
+                className={`w-full h-0.5 bg-white transition-all duration-200 ${
+                  isMenuOpen ? "opacity-0" : ""
+                }`}
+              />
+              <div
+                className={`w-full h-0.5 bg-white transition-all duration-200 ${
+                  isMenuOpen ? "-rotate-45 -translate-y-[7px]" : ""
+                }`}
+              />
             </div>
           </button>
         </div>
 
-        {/* Mobile Menu */}
-        <div className={`md:hidden overflow-hidden transition-all duration-300 ${isMenuOpen ? 'max-h-64 mt-4' : 'max-h-0'}`}>
-          <div className="flex flex-col space-y-2 py-4">
+        <div
+          className={`md:hidden overflow-hidden transition-all duration-200 ${
+            isMenuOpen ? "max-h-72 mt-3" : "max-h-0"
+          }`}
+        >
+          <div className="flex flex-col gap-1 pb-3">
             {navItems.map((item) => (
               <Link
                 key={item.path}
                 href={item.path}
                 onClick={() => setIsMenuOpen(false)}
-                className="flex items-center space-x-3 px-4 py-3 rounded-lg transition-all duration-300 text-gray-300 hover:bg-white/10 hover:text-white"
+                className="px-3 py-2.5 rounded-lg text-sm text-gray-300 hover:bg-white/5 hover:text-white"
               >
-                <span className="text-xl">{item.icon}</span>
-                <span>{item.label}</span>
+                {item.label}
               </Link>
             ))}
             <Link
               href="#contact"
               onClick={() => setIsMenuOpen(false)}
-              className="flex items-center space-x-3 px-4 py-3 rounded-lg text-cyan-400 border border-cyan-400/30 hover:bg-cyan-400/10 hover:text-white transition-all duration-300"
+              className="px-3 py-2.5 rounded-lg text-sm text-cyan-400 hover:bg-white/5"
             >
-              <span>📧</span>
-              <span>Contact Me</span>
+              Contact
             </Link>
           </div>
         </div>
