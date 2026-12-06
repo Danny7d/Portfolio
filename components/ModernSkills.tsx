@@ -9,28 +9,39 @@ function ModernSkills() {
         "React & Next.js",
         "TypeScript",
         "Tailwind CSS",
-        "Responsive UI / UX",
         "Vite",
+        "Mapbox GL / interactive maps",
       ],
     },
     {
-      title: "Backend & Data",
+      title: "Backend & APIs",
+      icon: "⚙️",
+      items: [
+        "FastAPI & Django / DRF",
+        "Python & TypeScript backends",
+        "REST APIs & multi-tenant design",
+        "Auth (sessions, CSRF, API keys)",
+        "Webhooks, rate limiting, idempotency",
+      ],
+    },
+    {
+      title: "Data & Infra",
       icon: "🗄️",
       items: [
-        "Supabase & PostgreSQL",
-        "Prisma",
-        "REST APIs",
-        "Authentication (NextAuth, Supabase Auth)",
-        "Webhooks & real-time",
+        "PostgreSQL & pgvector",
+        "Supabase & Prisma",
+        "SQLAlchemy / Alembic",
+        "Hybrid search (vector + full-text)",
+        "Embeddings (OpenAI, Gemini)",
       ],
     },
     {
-      title: "Tools & Workflow",
+      title: "Tools & Delivery",
       icon: "🛠️",
       items: [
         "Git & GitHub",
-        "Vercel",
-        "Linux",
+        "Vercel & Render",
+        "Docker (local dev)",
         "Product thinking & shipping",
         "Building in public",
       ],
@@ -38,15 +49,14 @@ function ModernSkills() {
   ];
 
   const extra = [
-    "HTML5",
-    "CSS3",
-    "ES6+",
-    "React Hooks",
+    "Argon2 / secure hashing",
+    "NextAuth",
     "Zod",
-    "npm",
-    "JSON",
-    "SEO basics",
+    "pytest / testing",
     "Telegram Bots",
+    "SEO basics",
+    "Linux",
+    "npm",
   ];
 
   return (
@@ -63,14 +73,14 @@ function ModernSkills() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skillGroups.map((group) => (
             <div
               key={group.title}
               className="glass glass-hover rounded-2xl p-8 hover-glow transition-all duration-500"
             >
               <div className="flex items-center justify-between mb-6">
-                <h3 className="text-2xl font-bold text-white">{group.title}</h3>
+                <h3 className="text-xl font-bold text-white">{group.title}</h3>
                 <div className="w-12 h-12 bg-gradient-to-r from-cyan-400 to-purple-400 rounded-lg flex items-center justify-center text-xl">
                   {group.icon}
                 </div>
@@ -79,7 +89,7 @@ function ModernSkills() {
                 {group.items.map((item) => (
                   <li
                     key={item}
-                    className="flex items-center gap-3 text-gray-200"
+                    className="flex items-center gap-3 text-gray-200 text-sm"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
                     <span>{item}</span>
